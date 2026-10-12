@@ -1,0 +1,17 @@
+name = "krunchie-orders"
+main = "index.js"
+compatibility_date = "2026-10-01"
+account_id = "b4b16a969b4e57fb4b1c81e6504e2018"
+workers_dev = false
+routes = [{ pattern = "krunchiesnack.vivlos.dev/api/*", zone_name = "vivlos.dev" }]
+
+[[send_email]]
+name = "MAIL"
+destination_address = "krunchiesnacks@gmail.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "krunchie-orders"
+database_id = "277311b5-85a7-4291-b4d8-06518bd19796"
+
+# Admin password: npx wrangler secret put ADMIN_PASSWORD
