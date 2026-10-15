@@ -2,9 +2,9 @@ import { EmailMessage } from 'cloudflare:email';
 
 // Money is integer sen. All values here are TESTING data until the real brief arrives.
 const PRODUCTS = [
-  { id: 'bbq', name: 'BBQ', desc: 'Placeholder', price: 500, theme: 'bbq' },
-  { id: 'cheese', name: 'Cheese', desc: 'Placeholder', price: 500, theme: 'cheese' },
-  { id: 'duo', name: 'Duo Pack (1 BBQ + 1 Cheese)', desc: 'Placeholder', price: 900, theme: 'duo' },
+  { id: 'bbq', name: 'BBQ', desc: '200g', price: 700, theme: 'bbq' },
+  { id: 'cheese', name: 'Cheese', desc: '200g', price: 700, theme: 'cheese' },
+  { id: 'duo', name: 'Duo Pack (1 BBQ + 1 Cheese)', desc: '400g', price: 1400, theme: 'duo' },
 ];
 const DELIVERY = [
   { id: 'pickup', name: 'Self pickup', fee: 0, needsAddress: false },
