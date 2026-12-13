@@ -77,7 +77,6 @@ const I18N = {
   'paid': ['dibayar', '已付款'],
   'shipped': ['dihantar', '已发货'],
   'cancelled': ['dibatalkan', '已取消'],
-  'Duo Pack (1 BBQ + 1 Cheese)': ['Pek Duo (1 BBQ + 1 Keju)', '双拼装（1 烧烤 + 1 芝士）'],
   'Self pickup': ['Ambil sendiri', '自取'],
   'Delivery (testing flat fee)': ['Penghantaran (kadar rata ujian)', '配送（测试统一运费）'],
   'Cash on delivery / pickup (testing)': ['Tunai semasa penghantaran / ambil (ujian)', '货到付款 / 自取付款（测试）'],
