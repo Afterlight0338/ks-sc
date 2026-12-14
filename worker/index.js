@@ -1,17 +1,17 @@
 import { EmailMessage } from 'cloudflare:email';
 
-// Money is integer sen. All values here are TESTING data until the real brief arrives.
+// Money is integer sen. Data from the group's business plan (MPUK1052).
 const PRODUCTS = [
   { id: 'bbq', name: 'BBQ', desc: '70g', price: 300, theme: 'bbq' },
   { id: 'cheese', name: 'Cheese', desc: '70g', price: 300, theme: 'cheese' },
 ];
 const DELIVERY = [
-  { id: 'pickup', name: 'Self pickup', fee: 0, needsAddress: false },
-  { id: 'delivery', name: 'Delivery (testing flat fee)', fee: 500, needsAddress: true },
+  { id: 'inasis', name: 'Delivery to your INASIS or an agreed spot at UUM', fee: 0, needsAddress: true },
 ];
 const PAYMENT = [
-  { id: 'cod', name: 'Cash on delivery / pickup (testing)' },
-  { id: 'transfer', name: 'Bank transfer (testing)' },
+  { id: 'cod', name: 'Cash on delivery' },
+  { id: 'tng', name: "Touch 'n Go eWallet" },
+  { id: 'qr', name: 'DuitNow / Bank Islam QR' },
 ];
 const STATUSES = ['new', 'paid', 'shipped', 'cancelled'];
 const FROM = 'orders@vivlos.dev';
@@ -84,7 +84,7 @@ async function createOrder(req, env) {
     .run();
 
   const text = [
-    `Order ${id} (TESTING)`,
+    `Order ${id}`,
     `Name: ${name}`, `Phone: ${phone}`, `Email: ${email || '-'}`,
     `Delivery: ${delivery.name}`, `Address: ${address || '-'}`,
     `Payment: ${payment.name}`, `Notes: ${notes || '-'}`, '',

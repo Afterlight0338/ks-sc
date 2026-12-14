@@ -117,7 +117,7 @@ async function renderProducts(grid) {
       el('div', { className: 'flavour-card-body' },
         el('h3', { className: 'flavour-name' }, tr(p.name)),
         el('p', { className: 'flavour-subhead' }, tr(p.desc)),
-        el('div', { className: 'product-price' }, rm(p.price), el('small', {}, ' ' + tr('testing price'))),
+        el('div', { className: 'product-price' }, rm(p.price)),
         el('div', { className: 'card-action' },
           el('button', { type: 'button', className: 'btn btn-primary', onclick: () => { Cart.add(p.id); document.dispatchEvent(new Event('shopadd')); } }, tr('Add to cart')))))));
   };
